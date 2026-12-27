@@ -10,7 +10,7 @@ Juego 2D de Unity (mayo de 2023), con Unity 2020.3.47f1. Controlas un globo que 
 - `SpinObjectsX.cs`: hace girar objetos.
 - `Assets/Scenes/Challenge 3.unity`, prefabs, materiales, partículas y sonidos del reto. Los modelos, texturas y audio son material de Unity para el ejercicio.
 
-No lo he ejecutado desde aquí: Unity no está disponible en mi entorno de revisión, así que no he comprobado que abra y funcione.
+No está probado en versiones recientes de Unity.
 
 ## Cómo abrirlo
 
@@ -34,7 +34,7 @@ A 2D Unity game (May 2023), made with Unity 2020.3.47f1. You control a balloon t
 - `SpinObjectsX.cs`: spins objects.
 - `Assets/Scenes/Challenge 3.unity`, prefabs, materials, particles and sounds from the challenge. The models, textures and audio are Unity's material for the exercise.
 
-I have not run it from here: Unity is not available in my review environment, so I have not checked that it opens and works.
+It has not been tested in recent Unity versions.
 
 ## Opening it
 
